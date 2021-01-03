@@ -32,6 +32,12 @@ Achievement_0_Id=""
 NetConnectionClassName="OnlineSubsystemSteam.SteamNetConnection"
 ```
 
+Edit your Target.cs file and add `bUsesSteam = true;` to it.
+
+Edit your Build.cs file and add `DynamicallyLoadedModuleNames.Add("OnlineSubsystemSteam");` to it.
+
+Enable SteamOnlineSubsystem plugin in your project.
+
 Then you're going to want to add the plugin to your Plugins folder or even the engine install folder (if from the marketplace) and just enable the plugin in your project.
 
 Voilà! 
